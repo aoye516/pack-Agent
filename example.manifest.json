@@ -1,0 +1,14 @@
+{
+  "id": "my-agent",
+  "name": "My Agent",
+  "description": "A portable agent packaged for dsh",
+  "skills": [],
+  "mcp": {},
+  "agent_md": [],
+  "memory": {
+    "mode": "safe",
+    "files": []
+  },
+  "tools": [],
+  "extra_files": []
+}
